@@ -1,3 +1,16 @@
+## __.설치
+```
+# 1. 다운로드
+wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/ssh-cmd -O ssh-cmd
+
+# 2. 실행권한
+chmod +x ssh-cmd
+
+# 3. 실행
+ssh-cmd
+```
+
+
 ## 00.개발요구사항
 - [SR_1.8.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.8.0)
 - [SR_1.7.1](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.7.1)
