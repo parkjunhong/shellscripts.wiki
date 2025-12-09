@@ -27,6 +27,9 @@ ssh-cmd
 - [SR_v1.1.0](https://github.com/parkjunhong/shellscripts/wiki/01.-API-%EB%AC%B8%EC%84%9C-SR_v1.1.0)
 - [SR_v1.0.0](https://github.com/parkjunhong/shellscripts/wiki/01.-API-%EB%AC%B8%EC%84%9C-SR_v1.0.0)
 
+## 02. 보안 문서
+- [SR_v1.0.0](https://github.com/parkjunhong/shellscripts/wiki/02.-%EB%B3%B4%EC%95%88%EB%AC%B8%EC%84%9C%E2%80%90SR_v1.0.0)
+
 ## XX. TroubleShooting
 - [20251209-3](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%903)
 - [20251209-2](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%902)
