@@ -24,6 +24,8 @@ ssh-cmd
 - [SR_v1.0.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.4.0)
 
 ## 02. TroubleShooting
+- [20251209-3*](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%903)
+- [20251209-2*](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%902)
 - [20251209-1](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%901)
 
 ---
