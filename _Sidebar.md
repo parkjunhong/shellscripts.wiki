@@ -1,4 +1,6 @@
 ## 00.개발요구사항
+- [SR_1.8.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.8.0)
+- [SR_1.7.1](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.7.1)
 - [SR_1.7.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.7.0)
 - [SR_1.6.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.6.0)
 - [SR_1.5.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.5.0)
