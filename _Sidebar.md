@@ -25,7 +25,7 @@ ssh-cmd
 
 ## 02. TroubleShooting
 - [20251209-3*](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%903)
-- [20251209-2*](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%902)
+- [20251209-2](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%902)
 - [20251209-1](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%901)
 
 ---
