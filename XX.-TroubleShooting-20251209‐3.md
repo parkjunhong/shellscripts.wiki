@@ -1,4 +1,4 @@
-## 요청
+# 요청
 <pre>
 >>>
 아래 기능에 따라서 명령어 수행단계의 credential 노출을 제어해.
@@ -46,3 +46,97 @@
 2. 개발요구서(SR_v1.8.4)는 v1.8.3을 기준으로 '추가/수정/삭제'된 내용만 새로 작성하고,
    나머지 내용은 그대로 유지해.
 </pre>
+
+---
+
+# 진행
+
+
+## 1. 최종 동작 정리 (명령어별 credential 노출 정책)
+
+### 1.1 용어
+
+* **masking list**: credential 칼럼이 항상
+  `****************` (고정 16글자) 로 표시되는 목록
+* **plain list**: credential 칼럼에 실제 값(비밀번호/키 경로)이 보이는 목록
+* `-s | --show-credential`:
+  **“연결정보 목록(-l)”에서만** masking / plain 전환에 사용
+  (connect / modify / delete / move-group 에서는 **무시** 또는 **사용 불가**)
+
+---
+
+### 1.2 명령어별 정책
+
+#### A. 연결정보 목록
+
+| 명령                     | 목록 타입   | 비고                   |
+| ---------------------- | ------- | -------------------- |
+| `ssh-cmd -l`           | masking | `-s` 없으면 무조건 masking |
+| `ssh-cmd -l -s`        | plain   | `-s` 있을 때만 plain     |
+| `ssh-cmd -l {expr}`    | masking | 검색 필터 + masking      |
+| `ssh-cmd -l -s {expr}` | plain   | 검색 필터 + plain        |
+
+> 여기서 `{expr}` 는 이미 구현된 규칙 그대로
+> (“옵션이 아니고, `{` `}` 로 감싼 문자열”) 이라고 가정.
+
+---
+
+#### B. 서버 접속 (connect)
+
+| 명령               | 목록 타입   | `-s` 지원 여부  |
+| ---------------- | ------- | ----------- |
+| `ssh-cmd`        | masking | 지원 안 함 (무시) |
+| `ssh-cmd {expr}` | masking | 지원 안 함 (무시) |
+
+* connect 흐름에서 **선택용 목록**은 항상 masking list.
+* 사용자가 `-s` 를 줘도 **목록은 무조건 masking**.
+
+---
+
+#### C. 연결정보 수정 (modify)
+
+| 명령                  | 목록 타입 | `-s` 지원 여부  |
+| ------------------- | ----- | ----------- |
+| `ssh-cmd -m`        | plain | 지원 안 함 (무시) |
+| `ssh-cmd -m {expr}` | plain | 지원 안 함 (무시) |
+
+* **선택용 목록 + 수정 전/후 preview** 모두 **plain list**.
+* 즉, `-m` 이 들어오면, `-s` 와 관계없이 **무조건 평문**으로 보여줌.
+
+---
+
+#### D. 연결정보 삭제 (delete)
+
+| 명령                  | 목록 타입   | `-s`        |
+| ------------------- | ------- | ----------- |
+| `ssh-cmd -d`        | masking | 지원 안 함 (무시) |
+| `ssh-cmd -d {expr}` | masking | 지원 안 함 (무시) |
+
+* 삭제 대상 선택용 목록 + 삭제 대상 preview는 **항상 masking**.
+
+---
+
+#### E. 연결정보 그룹 이동 (move-group)
+
+| 명령                   | 목록 타입   | `-s`        |
+| -------------------- | ------- | ----------- |
+| `ssh-cmd -mg`        | masking | 지원 안 함 (무시) |
+| `ssh-cmd -mg {expr}` | masking | 지원 안 함 (무시) |
+
+* 그룹 이동에서 보여주는 목록은 **항상 masking**.
+
+---
+
+### 1.3 `--show-credential|-s` 범위 요약
+
+* **적용되는 곳**
+
+  * `ssh-cmd -l ...` (연결정보 목록)
+* **무시/지원 안 되는 곳 (항상 고정 모드)**
+
+  * `ssh-cmd` / `ssh-cmd {expr}`       → connect (masking)
+  * `ssh-cmd -m [...]`                 → modify (plain)
+  * `ssh-cmd -d [...]`                 → delete (masking)
+  * `ssh-cmd -mg [...]`                → move-group (masking)
+
+---
