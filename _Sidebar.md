@@ -24,6 +24,7 @@ ssh-cmd
 - [SR_1.3.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.3.0)
 
 ## 01. API 문서
+- [SR_v1.1.0](https://github.com/parkjunhong/shellscripts/wiki/01.-API-%EB%AC%B8%EC%84%9C-SR_v1.1.0)
 - [SR_v1.0.0](https://github.com/parkjunhong/shellscripts/wiki/01.-API-%EB%AC%B8%EC%84%9C-SR_v1.0.0)
 
 ## 02. TroubleShooting
