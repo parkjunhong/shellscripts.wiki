@@ -1,3 +1,4 @@
+# [ssh-cmd](https://github.com/parkjunhong/shellscripts/blob/main/net/ssh-cmd)
 ## __. 설치
 ```
 # 1. 다운로드
@@ -9,7 +10,6 @@ chmod +x ssh-cmd
 # 3. 실행
 ssh-cmd
 ```
-
 
 ## 00. 개발요구사항
 - [SR_1.8.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v1.8.0)
@@ -25,3 +25,5 @@ ssh-cmd
 
 ## 02. TroubleShooting
 - [20251209-1](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%901)
+
+---
