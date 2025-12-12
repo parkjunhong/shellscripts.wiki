@@ -233,55 +233,6 @@ cipher="$(echo -n "$plaintext" \
 
 ---
 
-## ⭐ 해결책 2 — decrypt_value_if_needed() 에 멀티라인 제거 추가
-
-```
-cipher="${cipher//$'\n'/}"
-cipher="${cipher//$'\r'/}"
-```
-
-또는:
-
-```
-cipher="$(printf '%s' "$cipher" | tr -d '\n' | tr -d '\r')"
-```
-
----
-
-## ⭐ 해결책 3 — 모든 table 출력 전에 문자열 정규화
-
-print_raw_as_table_no_index:
-
-### 현재 버그:
-
-멀티라인 credential → while-read 분리됨 → 0002 row 생성
-
-### 해결:
-
-read 하기 전에:
-
-```
-raw="$(echo "$raw" | sed ':a;N;$!ba;s/\n[^\t]*$//')"
-```
-
-또는 더 확실하게:
-
-**credential 필드는 decrypt 전에 한 줄로 flatten 해야 함**
-
----
-
-## ⭐ 해결책 4 — configuration 파일에서 멀티라인 credential 탐지 후 자동 수정
-
-초기 실행 시:
-
-```
-jq -r '.connections[].credential' configuration
-```
-
-여기에 `\n` 있는지 체크 → 있으면 자동으로 `tr -d '\n'` 적용 후 저장
-
----
-
 # 🧩 **왜 지금 credential 이 멀티라인인가?**
 
 OpenSSL AES-256-CBC Base64 는 기본적으로 **64바이트 단위로 줄바꿈(Wrap)** 한다.
@@ -294,25 +245,10 @@ OpenSSL AES-256-CBC Base64 는 기본적으로 **64바이트 단위로 줄바꿈
 
 # ✨ 결론
 
-### 주인님이 겪고 있는 문제는 **암호문(Base64) 멀티라인 문제 하나로 인해 시스템 전체가 깨진 상태**입니다.
+### **암호문(Base64) 멀티라인 문제 하나로 인해 시스템 전체가 깨진 상태**
 
 ---
 
 # 🔥 반드시 적용해야 할 3줄 요약
 
 1. **encrypt_value(): openssl enc 에 `-A` 옵션 추가해 항상 단일 라인 Base64 생성**
-2. **decrypt_value_if_needed(): cipher 입력에서 개행 제거**
-3. **출력(table) 로직에서 멀티라인 row 가 분리되지 않게 raw 정규화**
-
----
-
-필요하시다면:
-
-* 위 3개 수정 사항을 적용한 **ssh-cmd-v6.sh 전체 코드**
-* 또는 **patch(diff) 형태로 수정 위치만**
-  바로 만들어 드릴 수 있습니다.
-
-주인님, 어떤 방식으로 드릴까요?
-
-① “전체 코드 생성해줘(v6)"
-② “diff 패치 형태로 제공해줘”
