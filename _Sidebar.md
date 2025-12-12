@@ -1,14 +1,14 @@
-# [ssh-cmd](https://github.com/parkjunhong/shellscripts/blob/main/net/ssh-cmd)
+# [ssh-cmd](https://github.com/parkjunhong/shellscripts/blob/main/net/sshctl)
 ## __. 설치
 ```
 # 1. 다운로드
-wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/ssh-cmd -O ssh-cmd
+wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl -O sshctl
 
 # 2. 실행권한
-chmod +x ssh-cmd
+chmod +x sshctl
 
 # 3. 실행
-ssh-cmd
+./sshctl
 ```
 
 ## 00. 개발요구사항
