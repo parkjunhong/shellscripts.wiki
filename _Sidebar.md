@@ -1,4 +1,4 @@
-# [ssh-cmd](https://github.com/parkjunhong/shellscripts/blob/main/net/sshctl)
+# [`sshctl`](https://github.com/parkjunhong/shellscripts/blob/main/net/sshctl)
 ## __. 설치
 ```
 # 1. 다운로드
