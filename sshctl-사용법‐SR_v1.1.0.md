@@ -19,6 +19,7 @@
 
 ---
 ## 0. 설치 ([Go 목차](#-목록))
+아래 내용을 복사(`아이콘 이용`)해서 `terminal`화면에서 실행을 합니다.
 ```
 # 1. 다운로드
 wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
