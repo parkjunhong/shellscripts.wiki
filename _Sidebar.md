@@ -2,13 +2,16 @@
 ## __. 설치
 ```
 # 1. 다운로드
-wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl -O sshctl
+wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
 
 # 2. 실행권한
-chmod +x sshctl
+chmod +x install-sshctl
 
 # 3. 실행
-./sshctl
+./install-sshctl
+
+# 4. 삭제
+rm -f install-sshctl
 ```
 
 ## 00. 개발요구사항
