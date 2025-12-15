@@ -21,6 +21,7 @@ rm -f install-sshctl
 - [SR_v1.1.0](https://github.com/parkjunhong/shellscripts/wiki/01.-API-%EB%AC%B8%EC%84%9C-SR_v1.1.0)
 
 ## 02. 보안 설계
+- [SR_v1.2.0](https://github.com/parkjunhong/shellscripts/wiki/02.-%EB%B3%B4%EC%95%88%EC%84%A4%EA%B3%84%E2%80%90SR_v1.2.0)
 - [SR_v1.1.0](https://github.com/parkjunhong/shellscripts/wiki/02.-%EB%B3%B4%EC%95%88%EC%84%A4%EA%B3%84%E2%80%90SR_v1.1.0)
 
 ## XX. TroubleShooting
