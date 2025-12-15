@@ -8,7 +8,7 @@ curl -fsSL --output install-sshctl https://raw.githubusercontent.com/parkjunhong
 chmod +x install-sshctl
 
 # 3. 실행
-./install-sshctl
+./install-sshctl -y
 ```
 
 ## __.사용법
