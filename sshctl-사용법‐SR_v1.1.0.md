@@ -30,9 +30,6 @@ chmod +x install-sshctl
 # 3. 실행
 ./install-sshctl
 
-# 4. 삭제
-rm -f install-sshctl
-
 ```
 ---
 
