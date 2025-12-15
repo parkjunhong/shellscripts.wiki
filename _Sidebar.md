@@ -9,6 +9,7 @@ chmod +x install-sshctl
 
 # 3. 실행
 ./install-sshctl -y
+
 ```
 
 ## __.사용법
