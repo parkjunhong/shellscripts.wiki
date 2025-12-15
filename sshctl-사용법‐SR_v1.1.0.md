@@ -25,7 +25,7 @@
 rm -f install-sshctl
 
 # 1. 다운로드
-wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
+wget --header='Cache-Control: no-cache' https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
 
 # 2. 실행권한
 chmod +x install-sshctl
