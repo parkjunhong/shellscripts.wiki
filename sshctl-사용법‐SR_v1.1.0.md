@@ -7,18 +7,18 @@
 >   - --move-group-connection | -mg
 
 ---
-# 📚 목차(바로가기)
-* [🚀 설치](#0-설치-목차가기)
-* [1️⃣ 새로운 ‘연결정보’ 추가 (--add-connection--a)](#1%EF%B8%8F%E2%83%A3-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%97%B0%EA%B2%B0%EC%A0%95%EB%B3%B4-%EC%B6%94%EA%B0%80---add-connection---a-목차가기)
-* [2️⃣ 연결정보 수정 (--modify-connection--m)](#2%EF%B8%8F⃣-연결정보-수정---modify-connection---m-목차가기)
-* [3️⃣ 연결정보 삭제 (--delete-connection--d)](#3%EF%B8%8F⃣-연결정보-삭제---delete-connection---d-목차가기)
-* [4️⃣ 그룹 이동 (--move-group-connection--mg)](#4%EF%B8%8F⃣-그룹-이동---move-group-connection---mg-목차가기)
-* [5️⃣ 접속](#5️⃣-접속-목차가기)
-  * [5-1 🔍 검색 기반 접속](#5-1--검색-기반-접속-목차가기)
-  * [5-2 📋 전체 목록 조회 (--list-all)](#5-2--전체-목록-조회----list-all-목차가기)
+# 📚 목록
+* [🚀 설치](#0-설치-목록)
+* [1️⃣ 새로운 ‘연결정보’ 추가 (--add-connection--a)](#1%EF%B8%8F⃣-새로운-연결정보-추가---add-connection---a-GO-목록)
+* [2️⃣ 연결정보 수정 (--modify-connection--m)](#2%EF%B8%8F⃣-연결정보-수정---modify-connection---m-Go-목록)
+* [3️⃣ 연결정보 삭제 (--delete-connection--d)](#3%EF%B8%8F⃣-연결정보-삭제---delete-connection---d-Go-목록)
+* [4️⃣ 그룹 이동 (--move-group-connection--mg)](#4%EF%B8%8F⃣-그룹-이동---move-group-connection---mg-Go-목록)
+* [5️⃣ 접속](#5️⃣-접속-Go-목록)
+  * [5-1 🔍 검색 기반 접속](#5-1--검색-기반-접속-Go-목록)
+  * [5-2 📋 전체 목록 조회 (--list-all)](#5-2--전체-목록-조회----list-all-Go-목록)
 
 ---
-## 0. 설치 ([목차가기](#-목차바로가기))
+## 0. 설치 ([Go 목차](#-목록))
 ```
 # 1. 다운로드
 wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
@@ -34,7 +34,7 @@ rm -f install-sshctl
 ```
 ---
 
-## 1️⃣ 새로운 ‘연결정보’ 추가 (`--add-connection | -a`) ([목차가기](#-목차바로가기))
+## 1️⃣ 새로운 ‘연결정보’ 추가 (`--add-connection | -a`) ([Go 목록](#-목록))
 ### 💻 실행
 
 ```bash
@@ -70,7 +70,7 @@ $ sshctl --add-connection
 
 ---
 
-## 2️⃣ 연결정보 수정 (`--modify-connection | -m`) ([목차가기](#-목차바로가기))
+## 2️⃣ 연결정보 수정 (`--modify-connection | -m`) ([Go 목록](#-목록))
 
 ### 💻 실행
 
@@ -124,7 +124,7 @@ $ sshctl --modify-connection
 
 ---
 
-## 3️⃣ 연결정보 삭제 (`--delete-connection | -d`) ([목차가기](#-목차바로가기))
+## 3️⃣ 연결정보 삭제 (`--delete-connection | -d`) ([Go 목록](#-목록))
 
 ### 💻 실행
 
@@ -158,7 +158,7 @@ $ sshctl --delete-connection
 
 ---
 
-## 4️⃣ 그룹 이동 (`--move-group-connection | -mg`) ([목차가기](#-목차바로가기))
+## 4️⃣ 그룹 이동 (`--move-group-connection | -mg`) ([Go 목록](#-목록))
 
 ### 💻 실행
 
@@ -194,11 +194,11 @@ $ sshctl --move-group-connection
 
 ---
 
-## 5️⃣ 접속 ([목차가기](#-목차바로가기))
+## 5️⃣ 접속 ([Go 목록](#-목록))
 
 ---
 
-## 5-1 🔍 검색 기반 접속 ([목차가기](#-목차바로가기))
+## 5-1 🔍 검색 기반 접속 ([Go 목록](#-목록))
 
 ```bash
 $ sshctl api
@@ -237,7 +237,7 @@ $ sshctl dev
 
 ---
 
-## 5-2 📋 전체 목록 조회 – `--list-all` ([목차가기](#-목차바로가기))
+## 5-2 📋 전체 목록 조회 – `--list-all` ([Go 목록](#-목록))
 
 ### 마스킹 리스트
 
