@@ -12,7 +12,7 @@ chmod +x sshctl
 ```
 
 ## 00. 개발요구사항
-- [SR_2.0.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v2.0.0)
+- [SR_v2.0.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v2.0.0)
 
 ## 01. API 문서
 - [SR_v1.1.0](https://github.com/parkjunhong/shellscripts/wiki/01.-API-%EB%AC%B8%EC%84%9C-SR_v1.1.0)
