@@ -1,17 +1,14 @@
 # [`sshctl`](https://github.com/parkjunhong/shellscripts/blob/main/net/sshctl)
-## __. 설치
+## __.설치
 ```
 # 1. 다운로드
-wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
+curl -fsSL --output install-sshctl https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl
 
 # 2. 실행권한
 chmod +x install-sshctl
 
 # 3. 실행
 ./install-sshctl
-
-# 4. 삭제
-rm -f install-sshctl
 ```
 
 ## __.사용법
