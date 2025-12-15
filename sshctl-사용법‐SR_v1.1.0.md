@@ -3,7 +3,7 @@
 
 ---
 # 📚 목록
-* [🚀 설치](#0-설치-목록)
+* [🚀 설치](#0-설치-Go-목록)
 * [1️⃣ 새로운 ‘연결정보’ 추가 (--add-connection--a)](#1%EF%B8%8F⃣-새로운-연결정보-추가---add-connection---a-GO-목록)
 * [2️⃣ 연결정보 수정 (--modify-connection--m)](#2%EF%B8%8F⃣-연결정보-수정---modify-connection---m-Go-목록)
 * [3️⃣ 연결정보 삭제 (--delete-connection--d)](#3%EF%B8%8F⃣-연결정보-삭제---delete-connection---d-Go-목록)
@@ -13,7 +13,7 @@
   * [5-2 📋 전체 목록 조회 (--list-all)](#5-2--전체-목록-조회----list-all-Go-목록)
 
 ---
-## 0. 설치 ([Go 목차](#-목록))
+## 0. 설치 ([Go 모록](#-목록))
 아래 내용을 복사(`아이콘 이용`)해서 `terminal`화면에서 실행을 합니다.
 
 ### ⚙️ `curl`
