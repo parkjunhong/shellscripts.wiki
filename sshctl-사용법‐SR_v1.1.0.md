@@ -20,10 +20,11 @@
 ---
 ## 0. 설치 ([Go 목차](#-목록))
 아래 내용을 복사(`아이콘 이용`)해서 `terminal`화면에서 실행을 합니다.
-### ⚙️ `wget`
+
+### ⚙️ `curl`
 ```
 # 1. 다운로드
-wget --header='Cache-Control: no-cache' https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
+curl -fsSL --output install-sshctl https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl
 
 # 2. 실행권한
 chmod +x install-sshctl
@@ -33,10 +34,10 @@ chmod +x install-sshctl
 
 ```
 
-### ⚙️ `curl`
+### ⚙️ `wget`
 ```
 # 1. 다운로드
-curl -fsSL --output install-sshctl https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl
+wget --header='Cache-Control: no-cache' https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
 
 # 2. 실행권한
 chmod +x install-sshctl
