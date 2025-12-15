@@ -1,10 +1,5 @@
 # `sshctl` 사용법
-> bash_completion 을 지원하므로 옵션을 편하게 사용할 수 있음.  
-> - `long` 옵션만 우선적으로 지원하지만, 실제 프로그램에서는 `short` 옵션도 지원함.  
->   - --add-connection | -a  
->   - --modify-connection | -m  
->   - --delet-connection | -d  
->   - --move-group-connection | -mg
+> bash_completion 을 지원하므로 옵션을 편하게 사용할 수 있음.
 
 ---
 # 📚 목록
