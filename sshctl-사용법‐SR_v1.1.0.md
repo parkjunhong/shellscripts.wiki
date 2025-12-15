@@ -6,6 +6,22 @@
 >   - --delet-connection | -d  
 >   - --move-group-connection | -mg
 
+---
+
+# 📑 목차(바로가기)
+
+* [0. 설치](#0-설치)
+* [1️⃣ 새로운 ‘연결정보’ 추가 (`--add-connection` · `-a`)](##1️⃣-새로운-연결정보-추가---add-connection--a)
+* [2️⃣ 연결정보 수정 (`--modify-connection` · `-m`)](##2️⃣-연결정보-수정---modify-connection--m)
+* [3️⃣ 연결정보 삭제 (`--delete-connection` · `-d`)](##3️⃣-연결정보-삭제---delete-connection--d)
+* [4️⃣ 그룹 이동 (`--move-group-connection` · `-mg`)](##4️⃣-그룹-이동---move-group-connection--mg)
+* [5️⃣ 접속](##5️⃣-접속)
+
+  * [5-1 🔍 검색 기반 접속](## 5-1 🔍 검색 기반 접속)
+  * [5-2 📋 전체 목록 조회 (`--list-all`)](## 5-2 📋 전체 목록 조회 – `--list-all`)
+
+---
+
 ## 0. 설치
 ```
 # 1. 다운로드
