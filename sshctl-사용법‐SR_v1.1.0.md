@@ -1,0 +1,256 @@
+# `sshctl` 사용법
+> bash_completion 을 지원하므로 옵션을 편하게 사용할 수 있음.  
+> - `long` 옵션만 우선적으로 지원하지만, 실제 프로그램에서는 `short` 옵션도 지원함.  
+>   - --add-connection | -a  
+>   - --modify-connection | -m  
+>   - --delet-connection | -d  
+>   - --move-group-connection | -mg
+
+## 0. 설치
+```
+# 1. 다운로드
+wget https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
+
+# 2. 실행권한
+chmod +x install-sshctl
+
+# 3. 실행
+./install-sshctl
+
+# 4. 삭제
+rm -f install-sshctl
+```
+---
+
+## 1️⃣ 새로운 ‘연결정보’ 추가 (`--add-connection | -a`)
+
+### 💻 실행
+
+```bash
+$ sshctl --add-connection
+```
+
+### ⏱️ 예시 흐름
+
+```bash
+$ sshctl --add-connection 
+❓ 그룹명을 입력하세요 [default]: dev
+❓ 이름(Name)을 입력하세요 (예: api, db, cache): api
+❓ host_type (ipv4|ipv6|domain) [ipv4]: domain
+❓ host (예: api.mycompany.co.kr 또는 203.0.113.10): api.mycompany.co.kr
+❓ port [22]: 2222
+❓ username: devop
+❓ password (입력 시 화면 표시 안됨): ********
+
+🔐 masterkey 를 사용해 credential 암호화 중...
+
+📋 신규 연결정보 미리보기 (plain)
+ - group      : dev
+ - name       : api
+ - host_type  : domain
+ - host       : api.mycompany.co.kr
+ - port       : 2222
+ - username   : devop
+ - credential : P@ssw0rd!   ← 평문
+
+❓ 위 정보로 저장하시겠습니까? [y/N]: y
+✅ 신규 연결정보가 저장되었습니다. (#=0007)
+```
+
+---
+
+## 2️⃣ 연결정보 수정 (`--modify-connection | -m`)
+
+### 💻 실행
+
+```bash
+$ sshctl --modify-connection
+```
+
+### ⏱️ 목록 확인 화면
+
+```bash
+📋 수정 가능한 연결 목록
+==============================================================================
+#     Group   Name        Host                     Port  User      Credential
+------------------------------------------------------------------------------
+0001  default api         db.mycompany.co.kr       22    dbadmin   ************
+0002  dev     api         api.mycompany.co.kr      2222  devop     ************
+0003  ops     bastion     bastion.mycompany.co.kr  22    ops        ************
+```
+
+### ⏱️ 수정 흐름
+
+```bash
+❓ 수정할 # 번호를 입력하세요: 0002
+
+✏️ 필드를 수정합니다. Enter 입력 시 기존 값 유지
+❓ group [dev]:
+❓ name [api]:
+❓ host_type (ipv4|ipv6|domain) [domain]:
+❓ host [api.mycompany.co.kr]:
+❓ port [2222]: 2200
+❓ username [devop]:
+❓ password (변경하지 않으면 Enter): ********NEW
+
+🔐 masterkey 암호화 중...
+
+📋 수정 결과 미리보기 (plain)
+ - group      : dev
+ - name       : api
+ - host_type  : domain
+ - host       : api.mycompany.co.kr
+ - port       : 2200
+ - username   : devop
+ - credential : NewP@ssw0rd!
+
+❓ 저장하시겠습니까? [y/N]: y
+✅ 연결정보가 수정되었습니다. (#=0002)
+```
+
+> ✔ modify-preview 는 항상 credential 평문 표시
+> ✔ 설정 파일에는 암호문(`ENC::<...>`)으로 저장됨
+
+---
+
+## 3️⃣ 연결정보 삭제 (`--delete-connection | -d`)
+
+### 💻 실행
+
+```bash
+$ sshctl --delete-connection
+```
+
+### ⏱️ 예시 화면
+
+```bash
+📋 삭제 대상 목록
+==============================================================================
+#     Group   Name        Host                     Port  User      Credential
+------------------------------------------------------------------------------
+0001  default api         db.mycompany.co.kr       22    dbadmin   ************
+0002  dev     api         api.mycompany.co.kr      2200  devop     ************
+0003  ops     bastion     bastion.mycompany.co.kr  22    ops        ************
+
+❓ 삭제할 번호 입력 (예: 0002 또는 0001,0003): 0001,0003
+
+⚠️ 삭제 예정 목록
+ - #0001 db.mycompany.co.kr  (credential 마스킹)
+ - #0003 bastion.mycompany.co.kr (credential 마스킹)
+
+❓ 정말 삭제하시겠습니까? [y/N]: y
+✅ 2개의 연결정보가 삭제되었습니다.
+```
+
+> ✔ delete-mode 는 credential 평문 노출 절대 없음
+> ✔ --show-credential 적용되지 않음
+
+---
+
+## 4️⃣ 그룹 이동 (`--move-group-connection | -mg`)
+
+### 💻 실행
+
+```bash
+$ sshctl --move-group-connection
+```
+
+### ⏱️ 예시 화면
+
+```bash
+📋 그룹 이동 대상 목록
+==============================================================================
+#     Group   Name        Host                     Port  User      Credential
+------------------------------------------------------------------------------
+0002  dev     api         api.mycompany.co.kr      2200  devop     ************
+0004  default cache       cache.mycompany.co.kr    22    cacheusr   ************
+
+❓ 그룹 이동할 번호 입력: 0004
+❓ 새 그룹명을 입력하세요: ops
+
+📋 그룹 이동 미리보기
+ - #       : 0004
+ - from    : default
+ - to      : ops
+ - name    : cache
+ - host    : cache.mycompany.co.kr
+ - user    : cacheusr
+   (credential 마스킹)
+
+❓ 저장하시겠습니까? [y/N]: y
+✅ 그룹이 ops 로 변경되었습니다.
+```
+
+---
+
+## 5️⃣ 접속
+
+---
+
+## 5-1 🔍 검색 기반 접속
+
+```bash
+$ sshctl api
+```
+
+### 예시 1) 검색 결과 1개 → 자동 접속
+
+```bash
+$ sshctl api
+🔍 'api' 로 1개의 연결을 찾았습니다.
+
+🚀 SSH 접속을 시작합니다...
+[ssh] ssh devop@api.mycompany.co.kr -p 2200
+```
+
+### 예시 2) 여러 개 → 선택
+
+```bash
+$ sshctl dev
+🔍 'dev' 로 2개의 연결을 찾았습니다.
+
+==============================================================================
+#     Group   Name        Host                     Port  User      Credential
+------------------------------------------------------------------------------
+0002  dev     api         api.mycompany.co.kr      2200  devop     ************
+0007  dev     cache       cache.mycompany.co.kr    22    cacheusr  ************
+
+❓ 접속할 번호를 선택하세요: 0007
+
+🚀 SSH 접속을 시작합니다...
+[ssh] ssh cacheusr@cache.mycompany.co.kr -p 22
+```
+
+> ✔ 접속 시 credential 평문 출력 없음
+> ✔ 내부에서만 복호화 후 sshpass 등에 전달됨
+
+---
+
+## 5-2 📋 전체 목록 조회 – `--list-all`
+
+### 마스킹 리스트
+
+```bash
+$ sshctl --list-all
+==============================================================================
+#     Group   Name        Host                     Port  User      Credential
+------------------------------------------------------------------------------
+0002  dev     api         api.mycompany.co.kr      2200  devop     ************
+0007  dev     cache       cache.mycompany.co.kr    22    cacheusr  ************
+```
+
+### 평문 credential 포함 조회
+
+```bash
+$ sshctl --show-credential --list-all
+==============================================================================
+#     Group   Name        Host                     Port  User      Credential
+------------------------------------------------------------------------------
+0002  dev     api         api.mycompany.co.kr      2200  devop     PlainPass123
+0007  dev     cache       cache.mycompany.co.kr    22    cacheusr  /home/cacheusr/.ssh/id_rsa
+```
+
+> ✔ show-credential 은 list-all / modify-connection 에서만 평문 허용
+> ✔ delete / move-group / connect 에서는 무조건 마스킹 유지
+
+---
