@@ -8,7 +8,7 @@
 
 ---
 # 📚 목차(바로가기)
-* [0. 설치](#0-설치)
+* [🚀 설치](#0-설치)
 * [1️⃣ 새로운 ‘연결정보’ 추가 (--add-connection--a)](#1%EF%B8%8F%E2%83%A3-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%97%B0%EA%B2%B0%EC%A0%95%EB%B3%B4-%EC%B6%94%EA%B0%80---add-connection---a-목차가기)
 * [2️⃣ 연결정보 수정 (--modify-connection--m)](#2%EF%B8%8F⃣-연결정보-수정---modify-connection---m-목차가기)
 * [3️⃣ 연결정보 삭제 (--delete-connection--d)](#3%EF%B8%8F⃣-연결정보-삭제---delete-connection---d-목차가기)
