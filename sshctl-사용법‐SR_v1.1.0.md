@@ -24,13 +24,10 @@
 
 # 1. 다운로드
 wget --header='Cache-Control: no-cache' https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl -O install-sshctl
-
 # 2. 실행권한
 chmod +x install-sshctl
-
 # 3. 실행
 ./install-sshctl
-
 # 4. 삭제
 rm -f install-sshctl
 
