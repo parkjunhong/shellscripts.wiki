@@ -29,8 +29,8 @@ curl -fsSL --output install-sshctl https://raw.githubusercontent.com/parkjunhong
 # 2. 실행권한
 chmod +x install-sshctl
 
-# 3. 실행
-./install-sshctl
+# 3. 설치 실행 (-y: 묻지 않고 설치)
+./install-sshctl -y
 
 ```
 
@@ -42,8 +42,8 @@ wget --header='Cache-Control: no-cache' https://raw.githubusercontent.com/parkju
 # 2. 실행권한
 chmod +x install-sshctl
 
-# 3. 실행
-./install-sshctl
+# 3. 설치 실행 (-y: 묻지 않고 설치)
+./install-sshctl -y
 
 ```
 ---
