@@ -1,7 +1,7 @@
 ---
 ## [`sshctl`](https://github.com/parkjunhong/shellscripts/blob/main/net/sshctl)
 
-- **__.Installation**
+- # **__.Installation**
   ```
   # 1. Download.
   curl -fsSL --output install-sshctl https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl
