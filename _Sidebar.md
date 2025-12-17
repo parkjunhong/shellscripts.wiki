@@ -11,7 +11,6 @@
 
   # 3. Install.
   ./install-sshctl -y
-
   ```
 - __.Files
   - [sshctl](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl/sshctl)
