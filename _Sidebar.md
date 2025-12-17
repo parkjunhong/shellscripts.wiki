@@ -12,13 +12,6 @@
   # 3. Install.
   ./install-sshctl -y
   ```
-- __.Files
-  - [sshctl](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl/sshctl)
-  - [sshctl.completion](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl/sshctl.completion)
-  - [man.1](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/1/sshctl.1)
-  - [man.5](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/5/sshctl-conf.5)
-  - [man.7](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/7/sshctl-security.7)
-  - [installer](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl)
 - __.How To
   - [SR_v1.2.0](https://github.com/parkjunhong/shellscripts/wiki/sshctl-%EC%82%AC%EC%9A%A9%EB%B2%95%E2%80%90SR_v1.2.0)
 - 00.Requirement
@@ -32,4 +25,11 @@
   - [20251209-03](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%9003)                
   - [20251209-02](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%9002)
   - [20251209-01](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%9001)
+- __.Files
+  - [sshctl](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl/sshctl)
+  - [sshctl.completion](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl/sshctl.completion)
+  - [man.1](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/1/sshctl.1)
+  - [man.5](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/5/sshctl-conf.5)
+  - [man.7](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/7/sshctl-security.7)
+  - [installer](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl)
 ---
