@@ -2,18 +2,18 @@
 > bash_completion 을 지원하므로 옵션을 편하게 사용할 수 있음.
 
 ---
-# 📚 목록
-* [🚀 설치](#0-설치-Go-목록)
-* [1️⃣ 새로운 ‘연결정보’ 추가 (--add-connection--a)](#1%EF%B8%8F⃣-새로운-연결정보-추가---add-connection---a-GO-목록)
-* [2️⃣ 연결정보 수정 (--modify-connection--m)](#2%EF%B8%8F⃣-연결정보-수정---modify-connection---m-Go-목록)
-* [3️⃣ 연결정보 삭제 (--delete-connection--d)](#3%EF%B8%8F⃣-연결정보-삭제---delete-connection---d-Go-목록)
-* [4️⃣ 그룹 이동 (--move-group-connection--mg)](#4%EF%B8%8F⃣-그룹-이동---move-group-connection---mg-Go-목록)
-* [5️⃣ 접속](#5️⃣-접속-Go-목록)
-  * [5-1 🔍 검색 기반 접속](#5-1--검색-기반-접속-Go-목록)
-  * [5-2 📋 전체 목록 조회 (--list-all)](#5-2--전체-목록-조회----list-all-Go-목록)
+## 📚 목차
+* [🚀 설치](#0-설치-Go-목차)
+* [1️⃣ 새로운 ‘연결정보’ 추가 (--add-connection--a)](#1%EF%B8%8F⃣-새로운-연결정보-추가---add-connection---a-Go-목차)
+* [2️⃣ 연결정보 수정 (--modify-connection--m)](#2%EF%B8%8F⃣-연결정보-수정---modify-connection---m-Go-목차)
+* [3️⃣ 연결정보 삭제 (--delete-connection--d)](#3%EF%B8%8F⃣-연결정보-삭제---delete-connection---d-Go-목차)
+* [4️⃣ 그룹 이동 (--move-group-connection--mg)](#4%EF%B8%8F⃣-그룹-이동---move-group-connection---mg-Go-목차)
+* [5️⃣ 접속](#5️⃣-접속-Go-목차)
+  * [5-1 🔍 검색 기반 접속](#5-1--검색-기반-접속-Go-목차)
+  * [5-2 📋 전체 목록 조회 (--list-all)](#5-2--전체-목록-조회----list-all-Go-목차)
 
 ---
-## 0. 설치 ([Go 목록](#-목록))
+## 0. 설치 ([Go 목차](#-목차))
 아래 내용을 복사(`아이콘 이용`)해서 `terminal`화면에서 실행을 합니다.
 
 ### ⚙️ `curl`
@@ -43,7 +43,7 @@ chmod +x install-sshctl
 ```
 ---
 
-## 1️⃣ 새로운 ‘연결정보’ 추가 (`--add-connection | -a`) ([Go 목록](#-목록))
+## 1️⃣ 새로운 ‘연결정보’ 추가 (`--add-connection | -a`) ([Go 목차](#-목차))
 ### 💻 실행
 
 ```bash
@@ -79,7 +79,7 @@ $ sshctl --add-connection
 
 ---
 
-## 2️⃣ 연결정보 수정 (`--modify-connection | -m`) ([Go 목록](#-목록))
+## 2️⃣ 연결정보 수정 (`--modify-connection | -m`) ([Go 목차](#-목차))
 
 ### 💻 실행
 
@@ -133,7 +133,7 @@ $ sshctl --modify-connection
 
 ---
 
-## 3️⃣ 연결정보 삭제 (`--delete-connection | -d`) ([Go 목록](#-목록))
+## 3️⃣ 연결정보 삭제 (`--delete-connection | -d`) ([Go 목차](#-목차))
 
 ### 💻 실행
 
@@ -167,7 +167,7 @@ $ sshctl --delete-connection
 
 ---
 
-## 4️⃣ 그룹 이동 (`--move-group-connection | -mg`) ([Go 목록](#-목록))
+## 4️⃣ 그룹 이동 (`--move-group-connection | -mg`) ([Go 목차](#-목차))
 
 ### 💻 실행
 
@@ -203,11 +203,11 @@ $ sshctl --move-group-connection
 
 ---
 
-## 5️⃣ 접속 ([Go 목록](#-목록))
+## 5️⃣ 접속 ([Go 목차](#-목차))
 
 ---
 
-## 5-1 🔍 검색 기반 접속 ([Go 목록](#-목록))
+## 5-1 🔍 검색 기반 접속 ([Go 목차](#-목차))
 
 ```bash
 $ sshctl api
@@ -246,7 +246,7 @@ $ sshctl dev
 
 ---
 
-## 5-2 📋 전체 목록 조회 – `--list-all` ([Go 목록](#-목록))
+## 5-2 📋 전체 목록 조회 – `--list-all` ([Go 목차](#-목차))
 
 ### 마스킹 리스트
 
