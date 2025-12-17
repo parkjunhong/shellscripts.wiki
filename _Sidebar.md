@@ -13,7 +13,7 @@ chmod +x install-sshctl
 ```
 
 
-## __.Download
+## __.Files
 - [sshctl](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl/sshctl)
 - [sshctl.completion](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/net/sshctl/sshctl.completion)
 - [man.1](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/1/sshctl.1)
