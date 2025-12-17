@@ -30,7 +30,6 @@ chmod +x install-sshctl
 
 ### 02. Function 
 - [SR_v1.1.0](https://github.com/parkjunhong/shellscripts/wiki/01.-API-%EB%AC%B8%EC%84%9C-SR_v1.1.0)
-
 ### XX. TroubleShooting
 - [20251210-01](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251210%E2%80%90-01)
 - [20251209-03](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%9003)                
