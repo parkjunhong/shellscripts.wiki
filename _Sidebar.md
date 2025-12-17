@@ -18,6 +18,7 @@
   - [man.1](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/1/sshctl.1)
   - [man.5](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/5/sshctl-conf.5)
   - [man.7](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.man/7/sshctl-security.7)
+  - [installer](https://raw.githubusercontent.com/parkjunhong/shellscripts/refs/heads/main/__.installation/install-sshctl)
 - __.How To
   - [SR_v1.1.0](https://github.com/parkjunhong/shellscripts/wiki/sshctl-%EC%82%AC%EC%9A%A9%EB%B2%95%E2%80%90SR_v1.1.0)
 - 00.Requirement
