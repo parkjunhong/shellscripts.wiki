@@ -27,6 +27,7 @@ chmod +x install-sshctl
 - [SR_v2.0.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v2.0.0)
 
 ## 01. Security
+- [SR_v1.2.1](https://github.com/parkjunhong/shellscripts/wiki/02.-%EB%B3%B4%EC%95%88%EC%84%A4%EA%B3%84%E2%80%90SR_v1.2.1)
 - [SR_v1.2.0](https://github.com/parkjunhong/shellscripts/wiki/02.-%EB%B3%B4%EC%95%88%EC%84%A4%EA%B3%84%E2%80%90SR_v1.2.0)
 - [SR_v1.1.0](https://github.com/parkjunhong/shellscripts/wiki/02.-%EB%B3%B4%EC%95%88%EC%84%A4%EA%B3%84%E2%80%90SR_v1.1.0)
 
