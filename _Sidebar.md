@@ -13,13 +13,13 @@
   ./install-sshctl -y
   ```
 - __.How To
-  - [SR_v1.2.0](https://github.com/parkjunhong/shellscripts/wiki/sshctl-%EC%82%AC%EC%9A%A9%EB%B2%95%E2%80%90SR_v1.2.0)
+  - [SR_v1.2.1](https://github.com/parkjunhong/shellscripts/wiki/sshctl-%EC%82%AC%EC%9A%A9%EB%B2%95%E2%80%90SR_v1.2.1)
 - 00.Requirement
-  - [SR_v2.1.0](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v2.1.0)
+  - [SR_v2.1.1](https://github.com/parkjunhong/shellscripts/wiki/00.-%EA%B0%9C%EB%B0%9C%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-SR_v2.1.1)
 - 01.Security
   - [SR_v1.3.0](https://github.com/parkjunhong/shellscripts/wiki/02.-%EB%B3%B4%EC%95%88%EC%84%A4%EA%B3%84%E2%80%90SR_v1.3.0)
 - 02.Function 
-  - [SR_v1.1.1](https://github.com/parkjunhong/shellscripts/wiki/01.-%ED%95%A8%EC%88%98%EC%84%A4%EA%B3%84%EB%AC%B8%EC%84%9C%E2%80%90SR_v1.1.1)
+  - [SR_v1.1.2](https://github.com/parkjunhong/shellscripts/wiki/01.-%ED%95%A8%EC%88%98%EC%84%A4%EA%B3%84%EB%AC%B8%EC%84%9C%E2%80%90SR_v1.1.2)
 - XX.TroubleShooting
   - [20251210-01](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251210%E2%80%90-01)
   - [20251209-03](https://github.com/parkjunhong/shellscripts/wiki/XX.-TroubleShooting-20251209%E2%80%9003)                
