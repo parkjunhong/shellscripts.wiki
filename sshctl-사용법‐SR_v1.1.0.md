@@ -4,10 +4,10 @@
 ---
 ## 📚 목차
 * [🚀 설치](#0-설치-Go-목차)
-* [1️⃣ 새로운 ‘연결정보’ 추가 (--add-connection--a)](#1%EF%B8%8F⃣-새로운-연결정보-추가---add-connection---a-Go-목차)
-* [2️⃣ 연결정보 수정 (--modify-connection--m)](#2%EF%B8%8F⃣-연결정보-수정---modify-connection---m-Go-목차)
-* [3️⃣ 연결정보 삭제 (--delete-connection--d)](#3%EF%B8%8F⃣-연결정보-삭제---delete-connection---d-Go-목차)
-* [4️⃣ 그룹 이동 (--move-group-connection--mg)](#4%EF%B8%8F⃣-그룹-이동---move-group-connection---mg-Go-목차)
+* [1️⃣ 새로운 ‘연결정보’ 추가 (--add-connection- | -a)](#1%EF%B8%8F⃣-새로운-연결정보-추가---add-connection---a-Go-목차)
+* [2️⃣ 연결정보 수정 (--modify-connection- | -m)](#2%EF%B8%8F⃣-연결정보-수정---modify-connection---m-Go-목차)
+* [3️⃣ 연결정보 삭제 (--delete-connection- | -d)](#3%EF%B8%8F⃣-연결정보-삭제---delete-connection---d-Go-목차)
+* [4️⃣ 그룹 이동 (--move-group-connection- | -mg)](#4%EF%B8%8F⃣-그룹-이동---move-group-connection---mg-Go-목차)
 * [5️⃣ 접속](#5️⃣-접속-Go-목차)
   * [5-1 🔍 검색 기반 접속](#5-1--검색-기반-접속-Go-목차)
   * [5-2 📋 전체 목록 조회 (--list-all)](#5-2--전체-목록-조회----list-all-Go-목차)
